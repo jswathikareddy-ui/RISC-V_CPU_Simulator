@@ -1,0 +1,7 @@
+30
+-10
+370350
+411
+49380
+771
+Program exit from an exit() system call

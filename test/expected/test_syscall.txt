@@ -1,0 +1,5 @@
+This is string from print_s()
+123456abc
+Enter a number: The number is: 42
+Enter a character: The character is: x
+Program exit from an exit() system call

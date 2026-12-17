@@ -1,0 +1,13 @@
+# Build output
+build/
+cmake-build-*/
+*.out
+*.exe
+
+# Simulator output (-d flag)
+dump.txt
+
+# Editor / OS files
+.idea/
+.vscode/
+.DS_Store
